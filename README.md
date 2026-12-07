@@ -1,16 +1,13 @@
-## Hi there 👋
+## hello from Australia, i'm FinesseRu 👋
 
-<!--
-**FinesseRu/FinesseRu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Australia.
 
-Here are some ideas to get you started:
+- ⚡ Fun fact: I debug faster with music on
+- 🛠️ Tinkering with side projects on weekends
+- 📚 Currently reading whatever the docs link to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FinesseRu&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=synthwave" alt="FinesseRu GitHub stats" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=FinesseRu&hide_border=true&theme=react-dark" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/SQLite-f778ba?style=for-the-badge&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/React-f778ba?style=for-the-badge&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-f778ba?style=for-the-badge&logoColor=white" alt="TypeScript" />
